@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FNF Chart → Scratch List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="panel left">
+      <div class="section">
+        <label class="label">FNF chart JSON</label>
+        <textarea id="input-json" placeholder="Paste FNF chart JSON here"></textarea>
+      </div>
+
+      <div class="controls">
+        <input type="file" id="file-input" accept=".json" />
+        <div class="time-mode">
+          <label for="time-mode">Time:</label>
+          <select id="time-mode">
+            <option value="raw">Chart time</option>
+            <option value="seconds">Seconds</option>
+          </select>
+        </div>
+        <button id="convert-btn">Convert</button>
+        <button id="clear-btn">Clear</button>
+      </div>
+
+      <div id="status"></div>
+    </div>
+
+    <div class="panel right">
+      <div class="section">
+        <label class="label">Scratch list text<br><span class="sublabel">time*type (0–3 opponent, 4–7 player)</span></label>
+        <textarea id="output-text" readonly></textarea>
+      </div>
+      <div class="controls">
+        <button id="copy-btn">Copy</button>
+        <button id="download-btn" class="secondary">Download .txt</button>
+        <span id="count"></span>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
